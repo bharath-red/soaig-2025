@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    font-family: Inter, system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body {
+    margin: 0;
+    background-color: #f9fafb;
+  }
+  /* Reset Vite default button styles so Tailwind classes take full control */
+  button {
+    border-radius: inherit;
+    border: none;
+    padding: 0;
+    font-size: inherit;
+    font-family: inherit;
+    background-color: transparent;
+    cursor: pointer;
+    transition: none;
+  }
+  button:focus,
+  button:focus-visible {
+    outline: 2px solid #5c1237;
+    outline-offset: 2px;
+  }
+}
