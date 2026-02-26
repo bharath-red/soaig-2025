@@ -40,7 +40,7 @@ export default function App() {
           <div className="flex items-center justify-between h-14">
             <div className="flex items-center gap-3">
               <img
-                src="/takshashila-logo.svg"
+                src={`${import.meta.env.BASE_URL}takshashila-logo.svg`}
                 alt="Takshashila Institution"
                 className="h-9 w-auto"
               />
